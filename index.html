@@ -77,7 +77,7 @@ body{padding-bottom:84px}
 .sticky.show{opacity:1;transform:none;pointer-events:auto}</style></head><body><header class="hero"><div class="hero-in">
 <img class="emblem" src="logo-emblem.png" alt="TOPP FAM JAM! logo" width="168" height="168">
 <h1>Big, bold colouring books<br><span>for every generation</span></h1>
-<p class="lead">80-picture books for little hands, Hidden Zentangle for teens and adults, and Large Print Keepsakes for seniors.</p>
+<p class="lead">80-picture books for little hands, all-ages colouring for kids and adults, Hidden Zentangle for teens and adults, and Large Print Keepsakes for seniors.</p>
 <p class="trust"><span>✓</span> Made by early childhood educators</p>
 <div class="cta"><a class="btn gold" data-q="TOPP+FAM+JAM" href="https://www.amazon.com/s?k=TOPP+FAM+JAM&i=stripbooks&tag=toppfamjam00-20"><span class="t">🛒 Shop on Amazon</span><svg class="smile" viewBox="0 0 40 14" aria-hidden="true"><path d="M2 3c9 7 25 8 34 1" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M31 1l6 3-4 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Paperbacks available on Amazon · Kids, teens, adults &amp; seniors</small></a><a class="btn ghost" href="https://www.pinterest.com/toppfamjam/">📌 Free pages on Pinterest</a><a class="btn ghost" href="https://www.youtube.com/@toppfamjam" target="_blank" rel="noopener">▶️ Watch us on YouTube</a><!-- TEMP COLOUR-ALONG BUTTON: remove on Nov 1, 2026 (with free/halloween-spider-web.pdf) --><a class="btn ghost" href="free/halloween-spider-web.pdf" target="_blank" rel="noopener">🎃 Free Colour-Along page</a><!-- /TEMP COLOUR-ALONG BUTTON --><a class="btn ghost hide" id="author" href="#">📚 Our Amazon author page</a></div>
 <p class="store">Prices in <b id="storeName">US$ on Amazon.com</b> · <button type="button" id="storeBtn">Shopping from Canada?</button></p>
@@ -126,6 +126,7 @@ body{padding-bottom:84px}
 </article>
 </section>
 <h2>🖍️ Kids <span style="font-size:15px;opacity:.6">ages 1-8</span></h2><p class="sub">80 big, bold pictures in every book</p><div class="grid" id="kids"></div><button class="more" data-s="kids">Show more ▾</button><a class="sec-cta" data-q="TOPP+FAM+JAM" href="https://www.amazon.com/s?k=TOPP+FAM+JAM&i=stripbooks&tag=toppfamjam00-20">Shop all kids books on Amazon →</a>
+<h2>🎨 Kids &amp; Adults</h2><p class="sub">All-ages colouring: 50 single-sided pages the whole family can share</p><div class="grid" id="allages"></div>
 <h2>🌀 Teen &amp; Adult</h2><p class="sub">Hidden Zentangle &amp; Mandalas: colour the pattern, find the animal</p><div class="grid" id="teen"></div><button class="more" data-s="teen">Show more ▾</button><a class="sec-cta" data-q="TOPP+FAM+JAM+zentangle" href="https://www.amazon.com/s?k=TOPP+FAM+JAM+zentangle&i=stripbooks&tag=toppfamjam00-20">Shop teen &amp; adult books on Amazon →</a>
 <h2>💛 Large Print for Seniors</h2><p class="sub">Large Print Keepsakes: bold lines, easy on the eyes, one design per page</p><div class="grid" id="seniors"></div><button class="more" data-s="seniors">Show more ▾</button><a class="sec-cta" data-q="TOPP+FAM+JAM+large+print" href="https://www.amazon.com/s?k=TOPP+FAM+JAM+large+print&i=stripbooks&tag=toppfamjam00-20">Shop large print books on Amazon →</a>
 <h2>🎬 Watch</h2><p class="sub">See the books in action</p><div class="vids"><div class="vid"><video controls muted playsinline preload="none" poster="videos/promo-reel.jpg"><source src="videos/promo-reel.mp4" type="video/mp4"></video><h3>Big, bold colouring for little hands</h3><p>Music: "Carefree" Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0</p></div><div class="vid"><video controls muted playsinline preload="none" poster="videos/family-commercial.jpg"><source src="videos/family-commercial.mp4" type="video/mp4"></video><h3>Colouring time for the whole family</h3></div><div class="vid"><video controls muted playsinline preload="none" poster="videos/catalogue-story.jpg"><source src="videos/catalogue-story.mp4" type="video/mp4"></video><h3>Explore the collection</h3></div></div>
@@ -324,6 +325,20 @@ const BOOKS=[
   "asin": "B0HT7LQ1HF",
   "cover": "covers-new/bacon-gospel.jpg",
   "live": true
+ },
+ {
+  "title": "Cute Yummy Desserts",
+  "section": "allages",
+  "asin": "",
+  "cover": "covers-new/cute-yummy-desserts.jpg",
+  "live": false
+ },
+ {
+  "title": "Dream Vacations Around the World",
+  "section": "allages",
+  "asin": "",
+  "cover": "covers-new/dream-vacations-around-the-world.jpg",
+  "live": false
  },
  {
   "title": "Hidden Zentangle: Big Cats",
